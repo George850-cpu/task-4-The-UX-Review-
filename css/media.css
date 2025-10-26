@@ -1,0 +1,755 @@
+
+@media screen and (max-width:640px) {
+    .navbar{
+        width: 90%;
+    }
+    .section1{
+        height: fit-content;
+    }
+    .section1 .navbar .menu ul{
+        display: none;
+    }
+    .section1 .navbar button{
+        display: none;
+    }
+    #menu-toggle:checked + .menu-icon  {
+    display: flex;
+    }
+    .section1 .container{
+        flex-direction: column;
+        margin-bottom: 70px;
+    }
+    .section1 .container .part-left{
+        width: 100%;
+    }
+    .btn-section1{
+        display: flex;
+        width: 100%;
+    }
+    .section1 .container .part-left p{
+        width: 100%;
+        padding: 10px;
+        font-size: 20px;
+        line-height: 25px;
+    }
+    .section1 .container .part-right{
+        width: 100%;
+    }
+    .section1 .container .part-right div img{
+        transform: rotate(0);
+        width: 100%;
+    }
+    .featured{
+    position: absolute;
+    top: -10px;
+    left: 83%;
+    }
+    .section2 .container{
+        flex-direction: column;
+    }
+    .section2 .container .card-left{
+        flex-direction: column;
+        width: 100%;
+    }
+    .section2 .container .lasted span{
+        display: none;
+    }
+    .section2 .container .card1 , .card2 , .card3{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 10px;
+    }
+    .tech ,.disgen ,.culture{
+        margin-top: 10px;
+    }
+    .new{
+        position: absolute;
+        top: 10px;
+    }
+    .img-card1,.img-card2,.img-card3{
+        display: block;
+        width: 90%;
+        margin-top: 30px;
+        margin-bottom: 0;
+    }
+    .section2 .container .card1 .icons-card1 ,.icons-card2,.icons-card3{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    button.load-more{
+        width: 80%;
+        display: block;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .card-right{
+        margin-top: 5px;
+        margin-bottom: 0;
+        width: 100%;
+    }
+    .section3 .container{
+        width: 80%;
+    }
+    .section3 .container .title{
+        width: 100%;
+        z-index: 2;
+    }
+    .section3::after{
+        z-index: 1;
+    }
+    .section3 .container .title h3{
+        width: 100%;
+        font-size: 24px;
+    }
+    .section3 .container .title{
+        text-align: center;
+        width: 100%;
+        position: relative;
+    }
+    .section3 .container .title::after{
+        position: absolute;
+        top: 110%;
+        left: 35%;
+    }
+    .icons-1{
+        width: 55%;
+    }
+    .section3 .container .cards-section3{
+        flex-direction: column;
+    }
+    .section3 .container .cards-section3 .card-1{
+        width: 100%;
+    }
+    .section3 .container .cards-section3 .card-2{
+        width: 100%;
+    }
+    .section3 .container .cards-section3 .card-3{
+        width: 100%;
+    }
+    .section4 .container{
+        width: 80%;
+    }
+    .section4 .container .title{
+        width: 100%;
+        position: relative;
+    }
+    .section4 .container .title h3{
+        font-size: 20px;
+    }
+    .section4 .container .title::after{
+        position: absolute;
+        top: 120%;
+        left: 35%;
+    }
+    .contact-sec4{
+        flex-direction: column;
+        width: 100%;
+    }
+    .contact-sec4 .titles-left{
+        width: 100%;
+    }
+    .contact-sec4 .titles-left h3{
+        width: 100%;
+        font-size: 28px;
+        margin-top: 20px;
+    }
+    .contact-sec4 .titles-left p{
+        width: 100%;
+    }
+    .contact-sec4 .titles-right{
+        width: 100%;
+    }
+    .check i {
+        padding: 10px 13px;
+    }
+    .discord i{
+        padding: 10px 12px;
+    }
+    .star i {
+        padding: 10px 2px;
+    }
+    .pen i{
+        padding: 10px 2px;
+    }
+
+    .footer{
+        height: fit-content;
+        margin-bottom: 20px;
+    }
+    .footer .container{
+        width: 100%;
+        flex-direction: column;
+    }
+    .part-one ,.part-two ,.part-three{
+        width: 100%;
+        padding: 0 10px;
+    }
+    .end{
+        flex-direction: column;
+        width: 100%;
+    }
+    .end p{
+        width: 100%;
+        padding: 0 10px;
+        margin-bottom: 10px;
+    }
+    .categories{
+        margin-bottom: 50px;
+        margin-top: 0;
+    }
+    
+}
+@media screen and (min-width:640px) and (max-width:768px) {
+    .navbar{
+        width: 90%;
+    }
+    .section1{
+        height: 150vh;
+    }
+    .section1 .navbar .menu ul{
+        display: none;
+    }
+    .section1 .navbar button{
+        display: none;
+    }
+    .section1 .container{
+        flex-direction: column;
+    }
+    .section1 .container .part-left{
+        width: 100%;
+    }
+    .btn-section1{
+        display: flex;
+        width: 100%;
+    }
+    .section1 .container .part-left p{
+        width: 100%;
+        padding: 10px;
+        font-size: 20px;
+        line-height: 25px;
+    }
+    .section1 .container .part-right{
+        width: 100%;
+    }
+    .section1 .container .part-right div img{
+        transform: rotate(0);
+        width: 100%;
+    }
+    .featured{
+    position: absolute;
+    top: -5px;
+    left: 83%;
+    }
+    .section2 .container{
+        flex-direction: column;
+    }
+    .section2 .container .card-left{
+        flex-direction: column;
+        width: 100%;
+    }
+    .section2 .container .lasted{
+        width: 100%;
+    }
+    .section2 .container .card-left .lasted h2{
+        width: 50%;
+        font-size: 30px;
+    }
+    .section2 .container .lasted span{
+        width: fit-content;
+    }
+    .section2 .container .card1 , .card2 , .card3{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 10px;
+        width: 100%;
+    }
+    .caption-card1,.caption-card2,.caption-card3{
+        width: 100%;
+        margin: 0;
+    }
+    .img-card1,.img-card2,.img-card3{
+        margin: 0;
+    }
+    .tech ,.disgen ,.culture{
+        margin-top: 10px;
+        font-size: 16px;
+    }
+    .section2 .container .card1 .icons-card1 ,.icons-card2,.icons-card3{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .new{
+        position: absolute;
+        top: 10px;
+    }
+    .hot{
+        position: absolute;
+        top: 30px;
+    }
+    .img-card1,.img-card2,.img-card3{
+        display: block;
+        width: 90%;
+        margin-top: 30px;
+        margin-bottom: 0;
+    }
+    button.load-more{
+        width: 60%;
+        display: block;
+        margin: auto;
+        margin-bottom: 20px;
+        
+    }
+    .card-right{
+        margin-top: 5px;
+        margin-bottom: 0;
+        width: 100%;
+    }
+    .section3{
+        margin-top: 30px;
+    }
+    .section3 .container{
+        width: 80%;
+    }
+    .section3 .container .title{
+        width: 100%;
+        z-index: 2;
+    }
+    .section3::after{
+        z-index: 1;
+    }
+    .icons-1{
+        width: 40%;
+    }
+    .section3 .container .title h3{
+        width: 100%;
+        font-size: 24px;
+    }
+    .section3 .container .title{
+        text-align: center;
+        width: 100%;
+        position: relative;
+    }
+    .section3 .container .title::after{
+        position: absolute;
+        top: 110%;
+        left: 35%;
+    }
+    .section3 .container .cards-section3{
+        flex-direction: column;
+    }
+    .section3 .container .cards-section3 .card-1{
+        width: 100%;
+    }
+    .section3 .container .cards-section3 .card-2{
+        width: 100%;
+    }
+    .section3 .container .cards-section3 .card-3{
+        width: 100%;
+    }
+    .section4 .container{
+        width: 80%;
+    }
+    .section4 .container .title{
+        width: 100%;
+        position: relative;
+    }
+    .section4 .container .title h3{
+        font-size: 20px;
+    }
+    .section4 .container .title::after{
+        position: absolute;
+        top: 120%;
+        left: 35%;
+    }
+    .contact-sec4{
+        flex-direction: column;
+        width: 100%;
+    }
+    .contact-sec4 .titles-left{
+        width: 100%;
+    }
+    .contact-sec4 .titles-left h3{
+        width: 100%;
+        font-size: 28px;
+        margin-top: 20px;
+    }
+    .contact-sec4 .titles-left p{
+        width: 100%;
+    }
+    .contact-sec4 .titles-right{
+        width: 100%;
+    }
+    .footer{
+        height: 800px;
+        margin-bottom: 20px;
+    }
+    .footer .container{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .part-one {
+        width: 100%;
+        padding: 0 10px;
+        margin-left: 10px;
+    }
+    .part-two{
+        width: 30%;
+        margin-left: 20px;
+    }
+    .part-three{
+        width: 50%;
+        margin-right: 20px;
+    }
+    .end{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        width: 100%;
+    }
+    .end p{
+        width: 100%;
+        padding: 0 10px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+    .end div{
+        margin: auto;
+    }
+    .end a{
+        width: 50%;
+    }
+    .categories{
+        margin-bottom: 50px;
+        margin-top: 0;
+    }
+}
+@media screen and (min-width:768px) and (max-width:1024px) {
+    .navbar{
+        width: 90%;
+    }
+    .section1{
+        height: 150vh;
+    }
+    .section1 .navbar .menu ul{
+        display: none;
+    }
+    .section1 .navbar button{
+        display: none;
+    }
+    .section1 .container{
+        flex-direction: column;
+    }
+    .section1 .container .part-left{
+        width: 100%;
+    }
+    .btn-section1{
+        display: flex;
+        width: 100%;
+    }
+    .section1 .container .part-left p{
+        width: 100%;
+        padding: 10px;
+        font-size: 20px;
+        line-height: 25px;
+    }
+    .section1 .container .part-right{
+        width: 100%;
+    }
+    .section1 .container .part-right div img{
+        transform: rotate(0);
+        width: 100%;
+    }
+    .featured{
+    position: absolute;
+    top: -5px;
+    left: 83%;
+    }
+    .section2 .container{
+        flex-direction: column;
+    }
+    .section2 .container .card-left{
+        flex-direction: column;
+        width: 100%;
+    }
+    .section2 .container .lasted{
+        width: 100%;
+    }
+    .section2 .container .card-left .lasted h2{
+        width: 50%;
+        font-size: 30px;
+    }
+    .section2 .container .lasted span{
+        width: fit-content;
+    }
+    .section2 .container .card1 , .card2 , .card3{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 10px;
+        width: 100%;
+    }
+    .caption-card1,.caption-card2,.caption-card3{
+        width: 100%;
+        margin: 0;
+    }
+    .img-card1,.img-card2,.img-card3{
+        margin: 0;
+    }
+    .tech ,.disgen ,.culture{
+        margin-top: 10px;
+        font-size: 16px;
+    }
+    .section2 .container .card1 .icons-card1 ,.icons-card2,.icons-card3{
+        width: 45%;
+        flex-wrap: wrap;
+    }
+    .new{
+        position: absolute;
+        top: 10px;
+    }
+    .hot{
+        position: absolute;
+        top: 30px;
+    }
+    .img-card1,.img-card2,.img-card3{
+        display: block;
+        width: 90%;
+        margin-top: 30px;
+        margin-bottom: 0;
+    }
+    button.load-more{
+        width: 60%;
+        display: block;
+        margin: auto;
+        margin-bottom: 20px;
+        
+    }
+    .card-right{
+        margin-top: 5px;
+        margin-bottom: 0;
+        width: 100%;
+    }
+    .section3{
+        margin-top: 30px;
+    }
+    .section3 .container{
+        width: 80%;
+    }
+    .section3 .container .title{
+        width: 100%;
+        z-index: 2;
+    }
+    .section3::after{
+        z-index: 1;
+    }
+    .icons-1{
+        width: 35%;
+    }
+    .section3 .container .title h3{
+        width: 100%;
+        font-size: 24px;
+    }
+    .section3 .container .title{
+        text-align: center;
+        width: 100%;
+        position: relative;
+    }
+    .section3 .container .title::after{
+        position: absolute;
+        top: 110%;
+        left: 35%;
+    }
+    .section3 .container .cards-section3{
+        flex-direction: column;
+    }
+    .section3 .container .cards-section3 .card-1{
+        width: 100%;
+    }
+    .section3 .container .cards-section3 .card-2{
+        width: 100%;
+    }
+    .section3 .container .cards-section3 .card-3{
+        width: 100%;
+    }
+    .section4 .container{
+        width: 80%;
+    }
+    .section4 .container .title{
+        width: 100%;
+        position: relative;
+    }
+    .section4 .container .title h3{
+        font-size: 20px;
+    }
+    .section4 .container .title::after{
+        position: absolute;
+        top: 120%;
+        left: 35%;
+    }
+    .contact-sec4{
+        flex-direction: column;
+        width: 100%;
+    }
+    .contact-sec4 .titles-left{
+        width: 100%;
+    }
+    .contact-sec4 .titles-left h3{
+        width: 100%;
+        font-size: 28px;
+        margin-top: 20px;
+    }
+    .contact-sec4 .titles-left p{
+        width: 100%;
+    }
+    .contact-sec4 .titles-right{
+        width: 100%;
+    }
+    .footer{
+        height: 800px;
+        margin-bottom: 20px;
+    }
+    .footer .container{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .part-one {
+        width: 100%;
+        padding: 0 10px;
+        margin-left: 10px;
+    }
+    .part-two{
+        width: 30%;
+        margin-left: 20px;
+    }
+    .part-three{
+        width: 0%;
+        margin-right: 20px;
+    }
+    .end{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        width: 100%;
+    }
+    .end p{
+        width: 100%;
+        padding: 0 10px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+    .end div{
+        margin: auto;
+    }
+    .end a{
+        width: 50%;
+    }
+    .categories{
+        margin-bottom: 50px;
+        margin-top: 0;
+    }
+}
+@media screen and (min-width:1024px) and (max-width:1280px) {
+    .navbar{
+        width: 90%;
+    }
+    .section1{
+        height: 100vh;
+    }
+    .section1 .navbar .menu ul{
+        display: none;
+    }
+    .section1 .navbar button{
+        display: none;
+    }
+    .section1 .container .part-left{
+        width: 60%;
+    }
+    .btn-section1{
+        display: flex;
+        width: 100%;
+    }
+    .section1 .container .part-left p{
+        width: 100%;
+        padding: 10px;
+        font-size: 20px;
+        line-height: 25px;
+    }
+    .section1 .container .part-right{
+        width: 30%;
+    }
+    .section1 .container .part-right div img{
+        transform: rotate(3deg);
+        width:320px;
+        height: 320px;
+        margin-top: 60px;
+    }
+    .featured{
+    position: absolute;
+    top: 30px;
+    left: 83%;
+    }
+    .section2 .container{
+        margin-bottom: 40px;
+    }
+    .section2 .container .card-left{
+        width: 80%;
+    }
+    .section2 .container .lasted{
+        width: 100%;
+    }
+    .section2 .container .card-left .lasted h2{
+        width: 50%;
+        font-size: 30px;
+    }
+    .section2 .container .lasted span{
+        width: fit-content;
+    }
+    .img-card1,.img-card2,.img-card3{
+        width: 40%;
+        margin-bottom: 90px;
+    }
+    .caption-card1,.caption-card2,.caption-card3{
+        width: 100%;
+        margin-left: 30px;
+    }
+    .section2 .container .card1 .caption-card1 p{
+        font-size: 17px;
+    }
+    .card-right{
+    width: 45%;
+    margin-left: 40px;
+    }
+    .section2 .container .card1 .icons-card1 ,.icons-card2,.icons-card3{
+        width: 95%;
+    }
+    button.load-more{
+        display: block;
+        margin: auto;
+    }
+    .cards-section3{
+        flex-wrap: wrap;
+    }
+    .cards-section3 .card-1{
+        width: 45%;
+    }
+    .cards-section3 .card-2{
+        width: 45%;
+        padding: 50px 0;
+    }
+    .cards-section3 .card-3{
+        width: 40%;
+        padding: 50px 0;
+    }
+    .contact-sec4 .titles-left{
+        width: 40%;
+    }
+    .contact-sec4 .titles-left p{
+        width: 500px;
+    }
+    .contact-sec4 .titles-righ{
+        width: 40%;
+        margin-left: 50px;
+    }
+
+}
